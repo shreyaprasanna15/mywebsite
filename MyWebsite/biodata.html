@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bio-data</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+<h1 class="title">Bio-data</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="resume.html">Resume</a>
+    <a href="biodata.html">Bio-data</a>
+</nav>
+<div id="biodata-box">
+    <h2>Loading Bio-data...</h2>
+</div>
+<script>
+$(document).ready(function(){
+     const data = {
+        "name": "Shreya Prasanna Kumar",
+        "dob": "15-09-2005",
+        "gender": "Female",
+        "nationality": "Indian",
+        "father": "Prasanna Kumar",
+        "mother": "Rekha Prasanna",
+        "address": "123,Jalahalli, Bangalore, Karnataka, India",
+        "phone": "+91-9876543210",
+        "email": "shreya.prasanna@gmail.com"
+    }; 
+
+    setTimeout(function() {
+        let html = `
+            <table>
+                <tr><td>Name</td><td>${data.name}</td></tr>
+                <tr><td>DOB</td><td>${data.dob}</td></tr>
+                <tr><td>Gender</td><td>${data.gender}</td></tr>
+                <tr><td>Nationality</td><td>${data.nationality}</td></tr>
+                <tr><td>Father</td><td>${data.father}</td></tr>
+                <tr><td>Mother</td><td>${data.mother}</td></tr>
+                <tr><td>Address</td><td>${data.address}</td></tr>
+                <tr><td>Phone</td><td>${data.phone}</td></tr>
+                <tr><td>Email</td><td>${data.email}</td></tr>
+            </table>
+        `;
+        $("#biodata-box").html(html);
+    }, 1000);
+});
+
+
+</script>
+</body>
+</html>
